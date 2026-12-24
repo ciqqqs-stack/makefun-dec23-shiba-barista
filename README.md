@@ -8,5 +8,5 @@ Entry: one square image (`entry.png`, 1024x1024) — a focused Shiba Inu in a ba
 - Run: `python3 main.py` (writes `entry.png` to `$MAKEFUN_OUTPUT_DIR`, or `/output` if unset).
 - Competition: `u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f`
 - Deadline: 2026-12-26 16:02 CST · $2.03 / 5 places
-- Status: built locally only; not submitted.
+- Status: tested 2026-12-24, main.py validates the square PNG and copies it byte-identically.
 Referral code: jp78xf82
